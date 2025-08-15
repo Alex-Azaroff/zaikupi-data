@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Молоко",
+    "category": "🥛 Молочные",
+    "measure": "л.",
+    "shelfLife": 7
+  },
+  {
+    "name": "Масло сливочное",
+    "category": "🥛 Молочные",
+    "measure": "г.",
+    "shelfLife": 30
+  },
+  {
+    "name": "Йогурт",
+    "category": "🥛 Молочные",
+    "measure": "шт.",
+    "shelfLife": 14
+  },
+  {
+    "name": "Творог",
+    "category": "🥛 Молочные",
+    "measure": "г.",
+    "shelfLife": 10
+  },
+  {
+    "name": "Сыр",
+    "category": "🥛 Молочные",
+    "measure": "г.",
+    "shelfLife": 21
+  },
+  {
+    "name": "Хлеб",
+    "category": "🍞 Хлебобулочные",
+    "measure": "шт.",
+    "shelfLife": 3
+  }
+]

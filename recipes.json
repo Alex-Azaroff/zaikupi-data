@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Омлет с овощами",
+    "difficulty": "легкий",
+    "time": 15,
+    "ingredients": [
+      { "name": "Яйца", "amount": 3, "measure": "шт." },
+      { "name": "Молоко", "amount": 0.1, "measure": "л." },
+      { "name": "Помидоры", "amount": 0.2, "measure": "кг." },
+      { "name": "Лук", "amount": 0.1, "measure": "кг." }
+    ],
+    "steps": [
+      "Взбить яйца с молоком",
+      "Нарезать овощи",
+      "Жарить на сковороде 5 минут"
+    ],
+    "image": "https://example.com/omelet.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Рисовая каша",
+    "difficulty": "легкий",
+    "time": 20,
+    "ingredients": [
+      { "name": "Рис", "amount": 200, "measure": "г." },
+      { "name": "Молоко", "amount": 0.5, "measure": "л." },
+      { "name": "Сахар", "amount": 50, "measure": "г." }
+    ],
+    "steps": [
+      "Промыть рис",
+      "Варить в молоке 15 минут",
+      "Добавить сахар"
+    ],
+    "image": "https://example.com/rice-porridge.jpg"
+  }
+]
